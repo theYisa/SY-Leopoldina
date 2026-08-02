@@ -1,0 +1,240 @@
+:root{
+  --dark-main: rgba(9, 57, 96, 1);
+  --dark-small: rgba(5, 40, 69, 0.816);
+  --light-main: rgba(90, 179, 252, 1);
+  --light-small: rgba(90, 179, 252, 0.812);
+  --orange-main: rgba(255, 140, 0, 1);
+  --orange-nav: rgba(255, 215, 64, 1);
+  --white-main: rgba(255, 255, 255, 0.906);
+  --soft-grey: #f8fafc;
+
+
+  --dark-teal: #0a2626;
+  --army-green: #0d3838;
+  --light-green: #10b981;
+  --dark-orange: black;
+  --light-orange:  #ff6b00; 
+  --dark-gold: #675107;
+  --light-gold: #e6bb2c;
+}
+
+.footer {
+  margin-top: 60px;
+  background-color: var(--dark-main);
+  color: var(--white-main);
+}
+.f-divider {
+  height: 6px;
+  width: 100%;
+  background-color: var(--orange-main);
+}
+.f-main-row {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 50px 20px;
+  display: flex;
+}
+.f-columnFirst {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  flex: 0.7;
+  max-width: 400px;
+}
+.f-fullName {
+  font-size: 2.7rem;
+  font-weight: 950;
+  line-height: 60px;
+  letter-spacing: 2px;
+  color: rgba(9, 57, 96, 1);
+  text-shadow: 
+    1px 1px 1px grey, /* Highlight on bottom edge */
+    -1px -1px 1px rgba(0, 0, 0, 0.7);    /* Deep shadow on top edge */
+  margin-bottom: 5px;
+}
+
+/* COLOR SWITCH 4b */
+.footer.g{
+  background: linear-gradient(rgba(34, 37, 16, 0.664), rgba(30, 30, 1, 0.841)), url('art (4).jpg');
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+.footer.g, .footer.g .footer-link{
+    color: rgb(209, 207, 207);
+}
+.footer.g .f-fullName, .footer.g .f-est{
+  color: var(--dark-gold);
+}
+/* --------=----------------Gold Color---------------------------------- */
+.footer.y{
+  background: linear-gradient( black, rgba(16, 22, 0, 0.966), #443502e2), url('art (6).jpg');
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+.footer.y, .footer.y .f-fullName, .footer.y .f-est{
+    color: var(--dark-gold);
+}
+/* --------=----------------Red Color---------------------------------- */
+.footer.r{
+    background-color: var(--dark-orange);
+}
+.footer.r .f-fullName, .footer.r .f-est{
+    color: var(--dark-orange);
+    text-shadow: 
+    1px 1px 1px rgb(194, 187, 187), /* Highlight on bottom edge */
+    -1px -1px 1px rgba(142, 114, 96, 0.7); 
+}
+/* --------=----------------Teal Color---------------------------------- */
+.footer.t{
+  background: linear-gradient(rgba(8, 87, 65, 0.787), var(--army-green), rgba(43, 42, 42, 0.969)), url('art (1).jpg');
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+.footer.t .f-fullName, .footer.t .f-est{
+  color: var(--army-green);
+}
+/* --------=----------------Orange Color---------------------------------- */
+
+
+
+
+.f-est{
+  font-size: 1.5rem;
+  color: rgba(9, 57, 96, 1);
+  text-shadow: 1px 1px 1px grey;
+}
+.f-other-columns {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columns on Desktop */
+}
+.f-column {
+  display: flex;
+  flex-direction: column;
+}
+.f-column h3 {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+.footer-link {
+  text-decoration: none;
+  color: var(--white-main);
+  margin-bottom: 18px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  width: fit-content;
+}
+.footer-link:hover {
+  color: var(--orange-main);
+  padding-left: 5px;
+}
+
+.f-row-bottom {
+  background-color: rgba(0, 0, 0, 0.2);
+  padding: 20px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+.footer.g .f-row-bottom{
+    background-color: rgba(0, 0, 0, 0.2);
+}
+.bottom-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+}
+.legal-info {
+  text-decoration: none;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.statement{
+  text-decoration: none;
+  color: var(--white-main);
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+.f-socials {
+  display: flex;
+  gap: 20px;
+  font-size: 1.5rem;
+}
+.social-icon {
+  color: var(--white-main);
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+.social-icon:hover, .statement:hover {
+  color: var(--orange-main);
+  transform: translateY(-3px);
+}
+.developer-tag {
+    display: flex;
+    gap: 15px;
+    opacity: 0.6;
+}
+.etc{
+    font-weight: bold;
+    font-size: 3em;
+    margin: -10px;
+    color: green;
+}
+.theE{
+    color: red;
+}
+.theC{
+    color: yellow;
+}
+.subEtc{
+    font-size: 9px;
+}
+/* ------------------ RESPONSIVE FOOTER ------------------ */
+
+@media (max-width: 1024px) {
+  .f-main-row {
+    flex-direction: column;
+    padding: 40px 20px;
+  } 
+  .f-columnFirst {
+    width: 100%;
+    margin-bottom: 30px;
+    text-align: center;
+    max-width: none;
+  }
+    .bottom-container {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .f-other-columns {
+    grid-template-columns: 1fr 1fr;
+  }
+  .bottom-container {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+  .legal-info {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .f-other-columns {
+    grid-template-columns: 1fr; /* All links stack in 1 column */
+    text-align: center;
+  }
+  .f-column {
+    align-items: center; /* Center links in the stack */
+  }
+  .f-fullName {
+    font-size: 1.8rem;
+  }
+}

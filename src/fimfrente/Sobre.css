@@ -1,0 +1,190 @@
+.sobre-hero-viva {
+  height: 80vh;
+  background: linear-gradient(#443502f9, rgba(16, 22, 0, 0.966), black), url('art (6).jpg');
+  background-position: center;
+  background-attachment: fixed;
+  background-size: cover;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+.hero-content-viva h1 {
+  font-size: 5rem;
+}
+.gold-text {
+  color: var(--raw-gold);
+  font-style: italic;
+}
+.animar-scroll {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease-out;
+}
+.animar-scroll.visivel {
+  opacity: 1;
+  transform: translateY(0);
+}
+.secao-proprietario {
+  padding: 90px 10%;
+}
+.discurso-wrapper {
+  display: flex;
+  gap: 80px;
+}
+.foto-area {
+  position: relative;
+  flex: 1;
+}
+.foto-perfil {
+  width: 100%;
+  border-radius: 20px;
+  position: relative;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.2);
+}
+.moldura-ouro {
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  width: 100%;
+  height: 100%;
+  border: 5px solid var(--raw-gold);
+  border-radius: 20px;
+}
+.estatistica-flutuante {
+  position: absolute;
+  bottom: 20px;
+  right: -30px;
+  background: var(--raw-gold);
+  color: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+.texto-area { flex: 1.5;}
+.icon-quote { font-size: 4rem; color: var(--raw-gold); opacity: 0.3; }
+.titulo-secao{ margin: 10px 0; }
+.p-destaque { font-size: 1.5rem; font-style: italic; color: var(--dark-main); margin-bottom: 20px; border-left: 4px solid var(--raw-gold); padding-left: 20px; }
+.p-notas { font-size: 18px; line-height: 1.6; color:rgb(2, 29, 39);}
+ .p-notas strong { font-size: 19px; color: var(--dark-gold); font-style: italic;}
+.assinatura-moderna{ margin-top: 10px;}
+.nome{ font-style: italic; font-size: 18px; font-weight: 600; margin: 5px;}
+.cargo { color: var(--dark-gold);}
+.secao-valores {
+  padding: 80px 10%;
+  background: linear-gradient(rgba(247, 247, 247, 0.9), rgba(247, 247, 247, 0.8));}
+.valores-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.valor-card {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.valor-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(96, 79, 9, 0.315);
+}
+.v-icon {
+  font-size: 3rem;
+  color: var(--raw-gold, #c5a059);
+  margin-bottom: 20px;
+}
+.valor-card h3 {
+  color: var(--dark-main, #093960);
+  margin-bottom: 15px;
+  font-size: 1.6rem;
+}
+.valor-card p {
+  color: #666;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+.principal {
+  background: var(--dark-main, #093960);
+  min-height: 300px;
+}
+.lema-viva {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+}
+.lema-viva span {
+  font-size: 1.8rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: var(--raw-gold);
+  padding: 10px;
+  border: 1px solid rgba(197, 160, 89, 0.3);
+  border-radius: 8px;
+  transition: background 0.3s;
+  cursor: pointer;
+}
+.lema-viva span:hover {
+  background: rgba(197, 160, 89, 0.1);
+}
+@media (max-width: 768px) {
+  .secao-valores {padding: 50px 5%;}
+  .valor-card {padding: 30px 20px;}
+  .lema-viva span {font-size: 1.4rem;}
+}
+@media (max-width: 900px) {
+  .discurso-wrapper { flex-direction: column; }
+  .ano { position: static; margin-bottom: 10px; }
+  .timeline-viva { padding-left: 20px; }
+  .ponto { left: -29px; }
+  .hero-content-viva h1 { font-size: 3rem; }
+}
+.secao-historia-viva {
+  background: var(--dark-main);
+  color: white;
+  padding: 60px 10%;
+}
+.timeline-viva {
+  margin-top: 50px;
+  border-left: 2px solid var(--raw-gold);
+  padding-left: 50px;
+  margin-left: 10%;
+}
+.timeline-passo {
+  position: relative;
+  margin-bottom: 60px;
+}
+.ano {
+  position: absolute;
+  left: -130px;
+  font-weight: 900;
+  color: var(--raw-gold);
+  font-size: 1.5rem;
+}
+.ponto {
+  position: absolute;
+  left: -59px;
+  top: 10px;
+  width: 16px;
+  height: 16px;
+  background: var(--raw-gold);
+  border-radius: 50%;
+  box-shadow: 0 0 20px var(--raw-gold);
+}
+.conteudo{
+  font-size: larger;
+}
+.conteudo p{
+  margin-top: 10px;
+  color: rgb(178, 178, 178);
+}

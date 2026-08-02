@@ -1,0 +1,137 @@
+.inscricao-page {
+  background: #f0f2f5;
+}
+.inscricao-header {
+  background-color: var(--army-green);
+  color: rgb(234, 232, 232);
+  padding: 80px 10%;
+  text-align: center;
+  z-index: 0;
+}
+.divider{
+  height: 6px;
+  width: 100%;
+  background-color: var(--orange-main);
+}
+.inscricao-header h1 { font-size: 2.8rem; margin-bottom: 5px;}
+.form-container-viva {
+  max-width: 900px;
+  margin: 20px auto -50px;
+  z-index: 10px;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  border: 5px solid rgba(128, 128, 128, 0.465);
+  box-shadow: 0 0 50px rgba(91, 113, 102, 0.697);
+}
+.form-section {
+  margin-bottom: 40px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #eee;
+}
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--army-green);
+  margin-bottom: 25px;
+  font-size: 1.3rem;
+  border-left: 4px solid var(--gold);
+  padding-left: 15px;
+}
+.grid-inputs {
+  padding-right: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  column-gap: 40px;
+  row-gap: 20px;
+  position: relative;
+}
+.foto{
+  grid-row: span 3;
+  max-width: 180px;
+  max-height: 180px;
+  text-align: center;
+  display: block;
+  margin-left: 10%;
+  overflow: hidden;
+}
+.fotoAtual{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.foto::file-selector-button{
+  display: block;
+  margin: 30% auto;
+}
+.input-viva {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid #f0f0f0;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+.input-viva:focus {
+  outline: none;
+  border-color: var(--gold);
+}
+.encarregado-alerta {
+  background: #fffdf5;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px dashed var(--gold);
+}
+.gerar{
+  display: grid;
+  grid-template-columns: 0.8fr 1.5fr;
+  gap: 5px;
+}
+.gerar-btn{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0px 2px 3px inset rgb(228, 149, 3);
+  border-radius: 8px;
+  color: whitesmoke;
+  background-color: var(--light-green);
+  cursor: pointer;
+}
+.gerar-btn:active{
+  background-color: whitesmoke;
+  transform: scale(0.9);
+  color: var(--orange-main);
+}
+.btn-enviar-inscricao {
+  width: 100%;
+  padding: 20px;
+  background: rgb(150, 150, 150);
+  box-shadow: 0 0px 2px 3px inset rgb(134, 129, 129);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  transition: transform 0.3s;
+}
+.btn-enviar-inscricao{
+  pointer-events: none;
+}
+.gerado{
+  background-color: var(--army-green);
+    pointer-events: all;
+}
+.gerado:hover {
+  transform: scale(1.02);
+  background: var(--light-green);
+}
+
+@media (max-width: 768px) {
+  .form-container-viva { margin: 10px 5%; padding: 20px; }
+}
